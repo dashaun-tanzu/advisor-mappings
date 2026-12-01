@@ -1,0 +1,17 @@
+{
+  "slug" : "spring-shell-jcommander-adapter",
+  "coordinates" : [ "org.springframework.shell:spring-shell-jcommander-adapter" ],
+  "repositoryUrl" : "",
+  "rewrite" : {
+    "2.0.x" : {
+      "recipes" : [ ],
+      "nextRewrite" : null,
+      "requirements" : {
+        "supportedGenerations" : {
+          "spring-shell" : "2.0.x"
+        },
+        "excludedArtifacts" : [ ]
+      }
+    }
+  }
+}

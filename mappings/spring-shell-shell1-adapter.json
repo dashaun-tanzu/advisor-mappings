@@ -1,0 +1,17 @@
+{
+  "slug" : "spring-shell-shell1-adapter",
+  "coordinates" : [ "org.springframework.shell:spring-shell-shell1-adapter" ],
+  "repositoryUrl" : "",
+  "rewrite" : {
+    "2.0.x" : {
+      "recipes" : [ ],
+      "nextRewrite" : null,
+      "requirements" : {
+        "supportedGenerations" : {
+          "spring-shell" : "2.0.x"
+        },
+        "excludedArtifacts" : [ ]
+      }
+    }
+  }
+}
