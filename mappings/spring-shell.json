@@ -1,35 +1,8 @@
 {
   "slug" : "spring-shell",
-  "coordinates" : [ "org.springframework.shell:spring-shell-core", "org.springframework.shell:spring-shell-core-autoconfigure", "org.springframework.shell:spring-shell-jline", "org.springframework.shell:spring-shell-starter" ],
+  "coordinates" : [ "org.springframework.shell:spring-shell-core", "org.springframework.shell:spring-shell-core-autoconfigure", "org.springframework.shell:spring-shell-jline", "org.springframework.shell:spring-shell-test", "org.springframework.shell:spring-shell-test-autoconfigure" ],
   "repositoryUrl" : "",
   "rewrite" : {
-    "2.0.x" : {
-      "recipes" : [ ],
-      "nextRewrite" : {
-        "version" : "2.1.x"
-      },
-      "requirements" : {
-        "supportedGenerations" : {
-          "spring-boot" : "1.5.x",
-          "spring-shell-jcommander-adapter" : "2.0.x",
-          "spring-shell-shell1-adapter" : "2.0.x",
-          "spring-shell-standard" : "2.0.x",
-          "spring-shell-standard-commands" : "2.0.x",
-          "spring-shell-table" : "2.0.x"
-        },
-        "excludedArtifacts" : [ ]
-      }
-    },
-    "2.1.x" : {
-      "recipes" : [ ],
-      "nextRewrite" : {
-        "version" : "3.0.x"
-      },
-      "requirements" : {
-        "supportedGenerations" : { },
-        "excludedArtifacts" : [ ]
-      }
-    },
     "3.0.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
@@ -53,7 +26,6 @@
           "spring-framework" : "6.0.x",
           "spring-shell-autoconfigure" : "3.1.x",
           "spring-shell-standard" : "3.1.x",
-          "spring-shell-standard-commands" : "3.1.x",
           "spring-shell-table" : "3.1.x"
         },
         "excludedArtifacts" : [ ]
@@ -87,12 +59,13 @@
       "requirements" : {
         "supportedGenerations" : {
           "apache-commons-io" : "2.20.x",
+          "junit-jupiter" : "5.12.x",
+          "junit-platform" : "1.12.x",
           "reactor" : "3.7.x",
           "spring-boot" : "3.5.x",
           "spring-framework" : "6.2.x",
           "spring-shell-autoconfigure" : "3.4.x",
           "spring-shell-standard" : "3.4.x",
-          "spring-shell-standard-commands" : "3.4.x",
           "spring-shell-table" : "3.4.x"
         },
         "excludedArtifacts" : [ ]
@@ -103,6 +76,7 @@
       "nextRewrite" : null,
       "requirements" : {
         "supportedGenerations" : {
+          "junit-jupiter" : "6.1.x",
           "spring-boot" : "4.0.x",
           "spring-framework" : "7.0.x"
         },
