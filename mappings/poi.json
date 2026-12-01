@@ -6,8 +6,7 @@
     "3.10.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "4.0.x",
-        "project" : null
+        "version" : "4.0.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -19,8 +18,7 @@
     "4.0.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "4.1.x",
-        "project" : null
+        "version" : "4.1.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -34,8 +32,7 @@
     "4.1.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "5.0.x",
-        "project" : null
+        "version" : "5.0.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -49,8 +46,7 @@
     "5.0.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "5.1.x",
-        "project" : null
+        "version" : "5.1.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -63,8 +59,7 @@
     "5.1.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "5.2.x",
-        "project" : null
+        "version" : "5.2.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -77,8 +72,7 @@
     "5.2.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "5.3.x",
-        "project" : null
+        "version" : "5.3.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -91,8 +85,7 @@
     "5.3.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "5.4.x",
-        "project" : null
+        "version" : "5.4.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -105,8 +98,7 @@
     "5.4.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "5.5.x",
-        "project" : null
+        "version" : "5.5.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -118,11 +110,25 @@
     },
     "5.5.x" : {
       "recipes" : [ ],
-      "nextRewrite" : null,
+      "nextRewrite" : {
+        "version" : "6.0.x"
+      },
       "requirements" : {
         "supportedGenerations" : {
           "apache-commons-collections" : "4.5.x",
           "apache-commons-compress" : "1.28.x"
+        },
+        "excludedArtifacts" : [ ]
+      }
+    },
+    "6.0.x" : {
+      "recipes" : [ ],
+      "nextRewrite" : null,
+      "requirements" : {
+        "supportedGenerations" : {
+          "apache-commons-collections" : "4.6.x",
+          "apache-commons-io" : "2.22.x",
+          "apache-commons-math" : "3.6.x"
         },
         "excludedArtifacts" : [ ]
       }

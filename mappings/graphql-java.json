@@ -832,6 +832,19 @@
     },
     "26.1.x" : {
       "recipes" : [ ],
+      "nextRewrite" : {
+        "version" : "26.2.x"
+      },
+      "requirements" : {
+        "supportedGenerations" : {
+          "java-dataloader" : "6.0.x",
+          "reactive-streams" : "1.0.x"
+        },
+        "excludedArtifacts" : [ ]
+      }
+    },
+    "26.2.x" : {
+      "recipes" : [ ],
       "nextRewrite" : null,
       "requirements" : {
         "supportedGenerations" : {

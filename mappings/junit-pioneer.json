@@ -6,8 +6,7 @@
     "0.1.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "0.2.x",
-        "project" : null
+        "version" : "0.2.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -19,8 +18,7 @@
     "0.2.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "0.3.x",
-        "project" : null
+        "version" : "0.3.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -32,8 +30,7 @@
     "0.3.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "0.4.x",
-        "project" : null
+        "version" : "0.4.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -45,8 +42,7 @@
     "0.4.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "0.5.x",
-        "project" : null
+        "version" : "0.5.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -58,8 +54,7 @@
     "0.5.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "0.6.x",
-        "project" : null
+        "version" : "0.6.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -71,8 +66,7 @@
     "0.6.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "0.7.x",
-        "project" : null
+        "version" : "0.7.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -84,8 +78,7 @@
     "0.7.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "0.8.x",
-        "project" : null
+        "version" : "0.8.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -97,8 +90,7 @@
     "0.8.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "0.9.x",
-        "project" : null
+        "version" : "0.9.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -110,8 +102,7 @@
     "0.9.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "1.0.x",
-        "project" : null
+        "version" : "1.0.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -124,8 +115,7 @@
     "1.0.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "1.1.x",
-        "project" : null
+        "version" : "1.1.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -138,8 +128,7 @@
     "1.1.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "1.2.x",
-        "project" : null
+        "version" : "1.2.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -152,8 +141,7 @@
     "1.2.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "1.3.x",
-        "project" : null
+        "version" : "1.3.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -166,8 +154,7 @@
     "1.3.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "1.4.x",
-        "project" : null
+        "version" : "1.4.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -180,8 +167,7 @@
     "1.4.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "1.5.x",
-        "project" : null
+        "version" : "1.5.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -194,8 +180,7 @@
     "1.5.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "1.6.x",
-        "project" : null
+        "version" : "1.6.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -208,8 +193,7 @@
     "1.6.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "1.7.x",
-        "project" : null
+        "version" : "1.7.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -222,8 +206,7 @@
     "1.7.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "1.8.x",
-        "project" : null
+        "version" : "1.8.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -237,8 +220,7 @@
     "1.8.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "1.9.x",
-        "project" : null
+        "version" : "1.9.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -252,8 +234,7 @@
     "1.9.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "2.0.x",
-        "project" : null
+        "version" : "2.0.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -267,8 +248,7 @@
     "2.0.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "2.1.x",
-        "project" : null
+        "version" : "2.1.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -282,8 +262,7 @@
     "2.1.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "2.2.x",
-        "project" : null
+        "version" : "2.2.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -297,8 +276,7 @@
     "2.2.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "2.3.x",
-        "project" : null
+        "version" : "2.3.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -311,12 +289,25 @@
     },
     "2.3.x" : {
       "recipes" : [ ],
-      "nextRewrite" : null,
+      "nextRewrite" : {
+        "version" : "3.0.x"
+      },
       "requirements" : {
         "supportedGenerations" : {
           "jackson" : "2.14.x",
           "junit-platform" : "1.11.x",
           "testcontainers" : "5.11.x"
+        },
+        "excludedArtifacts" : [ ]
+      }
+    },
+    "3.0.x" : {
+      "recipes" : [ ],
+      "nextRewrite" : null,
+      "requirements" : {
+        "supportedGenerations" : {
+          "junit-platform" : "6.1.x",
+          "testcontainers" : "6.1.x"
         },
         "excludedArtifacts" : [ ]
       }

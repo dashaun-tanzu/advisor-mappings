@@ -119,12 +119,27 @@
     },
     "5.5.x" : {
       "recipes" : [ ],
-      "nextRewrite" : null,
+      "nextRewrite" : {
+        "version" : "6.0.x"
+      },
       "requirements" : {
         "supportedGenerations" : {
           "apache-commons-collections" : "4.5.x",
           "apache-commons-compress" : "1.28.x",
           "apache-commons-io" : "2.21.x",
+          "apache-commons-math" : "3.6.x"
+        },
+        "excludedArtifacts" : [ ]
+      }
+    },
+    "6.0.x" : {
+      "recipes" : [ ],
+      "nextRewrite" : null,
+      "requirements" : {
+        "supportedGenerations" : {
+          "apache-commons-collections" : "4.6.x",
+          "apache-commons-compress" : "1.28.x",
+          "apache-commons-io" : "2.22.x",
           "apache-commons-math" : "3.6.x"
         },
         "excludedArtifacts" : [ ]

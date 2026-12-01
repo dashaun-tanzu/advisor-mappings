@@ -55,6 +55,16 @@
     },
     "3.21.x" : {
       "recipes" : [ ],
+      "nextRewrite" : {
+        "version" : "3.22.x"
+      },
+      "requirements" : {
+        "supportedGenerations" : { },
+        "excludedArtifacts" : [ ]
+      }
+    },
+    "3.22.x" : {
+      "recipes" : [ ],
       "nextRewrite" : null,
       "requirements" : {
         "supportedGenerations" : { },
