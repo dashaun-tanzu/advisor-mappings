@@ -1,0 +1,65 @@
+{
+  "slug" : "typesafe-java-sdk",
+  "coordinates" : [ "org.springaicommunity:typesafe-java-sdk" ],
+  "repositoryUrl" : "",
+  "rewrite" : {
+    "0.1.x" : {
+      "recipes" : [ ],
+      "nextRewrite" : {
+        "version" : "0.2.x"
+      },
+      "requirements" : {
+        "supportedGenerations" : {
+          "jackson" : "3.1.x",
+          "jackson-annotations" : "2.21.x",
+          "spring-boot" : "4.0.x",
+          "spring-framework" : "7.0.x"
+        },
+        "excludedArtifacts" : [ ]
+      }
+    },
+    "0.2.x" : {
+      "recipes" : [ ],
+      "nextRewrite" : {
+        "version" : "0.3.x"
+      },
+      "requirements" : {
+        "supportedGenerations" : {
+          "jackson" : "3.1.x",
+          "jackson-annotations" : "2.21.x",
+          "spring-boot" : "4.0.x",
+          "spring-framework" : "7.0.x"
+        },
+        "excludedArtifacts" : [ ]
+      }
+    },
+    "0.3.x" : {
+      "recipes" : [ ],
+      "nextRewrite" : {
+        "version" : "0.4.x"
+      },
+      "requirements" : {
+        "supportedGenerations" : {
+          "jackson" : "3.1.x",
+          "jackson-annotations" : "2.21.x",
+          "spring-boot" : "4.0.x",
+          "spring-framework" : "7.0.x"
+        },
+        "excludedArtifacts" : [ ]
+      }
+    },
+    "0.4.x" : {
+      "recipes" : [ ],
+      "nextRewrite" : null,
+      "requirements" : {
+        "supportedGenerations" : {
+          "jackson" : "3.1.x",
+          "jackson-annotations" : "2.21.x",
+          "spring-boot" : "4.0.x",
+          "spring-framework" : "7.0.x"
+        },
+        "excludedArtifacts" : [ ]
+      }
+    }
+  }
+}
