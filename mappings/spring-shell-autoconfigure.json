@@ -19,12 +19,26 @@
     },
     "3.4.x" : {
       "recipes" : [ ],
-      "nextRewrite" : null,
+      "nextRewrite" : {
+        "version" : "4.0.x"
+      },
       "requirements" : {
         "supportedGenerations" : {
           "spring-boot" : "3.5.x",
           "spring-framework" : "6.2.x",
           "spring-shell" : "3.4.x"
+        },
+        "excludedArtifacts" : [ ]
+      }
+    },
+    "4.0.x" : {
+      "recipes" : [ ],
+      "nextRewrite" : null,
+      "requirements" : {
+        "supportedGenerations" : {
+          "spring-boot" : "4.0.x",
+          "spring-shell-core" : "4.0.x",
+          "spring-shell-jline" : "4.0.x"
         },
         "excludedArtifacts" : [ ]
       }

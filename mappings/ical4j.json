@@ -141,6 +141,18 @@
     },
     "4.4.x" : {
       "recipes" : [ ],
+      "nextRewrite" : {
+        "version" : "4.5.x"
+      },
+      "requirements" : {
+        "supportedGenerations" : {
+          "apache-commons-lang" : "3.18.x"
+        },
+        "excludedArtifacts" : [ ]
+      }
+    },
+    "4.5.x" : {
+      "recipes" : [ ],
       "nextRewrite" : null,
       "requirements" : {
         "supportedGenerations" : {

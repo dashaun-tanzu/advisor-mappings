@@ -6,8 +6,7 @@
     "0.30.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "0.31.x",
-        "project" : null
+        "version" : "0.31.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -22,8 +21,7 @@
     "0.31.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "0.32.x",
-        "project" : null
+        "version" : "0.32.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -38,8 +36,7 @@
     "0.32.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "0.33.x",
-        "project" : null
+        "version" : "0.33.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -53,12 +50,25 @@
     },
     "0.33.x" : {
       "recipes" : [ ],
-      "nextRewrite" : null,
+      "nextRewrite" : {
+        "version" : "0.34.x"
+      },
       "requirements" : {
         "supportedGenerations" : {
           "archunit" : "1.4.x",
           "jmolecules-spring" : "0.33.x",
           "json-path" : "2.9.x",
+          "spring-framework" : "6.2.x"
+        },
+        "excludedArtifacts" : [ ]
+      }
+    },
+    "0.34.x" : {
+      "recipes" : [ ],
+      "nextRewrite" : null,
+      "requirements" : {
+        "supportedGenerations" : {
+          "archunit" : "1.4.x",
           "spring-framework" : "6.2.x"
         },
         "excludedArtifacts" : [ ]

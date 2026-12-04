@@ -1,6 +1,6 @@
 {
   "slug" : "spring-shell",
-  "coordinates" : [ "org.springframework.shell:spring-shell-core", "org.springframework.shell:spring-shell-core-autoconfigure", "org.springframework.shell:spring-shell-jline", "org.springframework.shell:spring-shell-test", "org.springframework.shell:spring-shell-test-autoconfigure" ],
+  "coordinates" : [ "org.springframework.shell:spring-shell-core", "org.springframework.shell:spring-shell-core-autoconfigure", "org.springframework.shell:spring-shell-jline", "org.springframework.shell:spring-shell-test", "org.springframework.shell:spring-shell-test-autoconfigure", "org.springframework.shell:spring-shell-starter", "org.springframework.shell:spring-shell-starter-test" ],
   "repositoryUrl" : "",
   "rewrite" : {
     "3.0.x" : {

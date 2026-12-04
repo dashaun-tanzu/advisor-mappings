@@ -6,8 +6,7 @@
     "0.20.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "0.21.x",
-        "project" : null
+        "version" : "0.21.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -19,8 +18,7 @@
     "0.21.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "0.22.x",
-        "project" : null
+        "version" : "0.22.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -32,8 +30,7 @@
     "0.22.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "0.23.x",
-        "project" : null
+        "version" : "0.23.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -45,8 +42,7 @@
     "0.23.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "0.24.x",
-        "project" : null
+        "version" : "0.24.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -58,8 +54,7 @@
     "0.24.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "0.25.x",
-        "project" : null
+        "version" : "0.25.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -71,8 +66,7 @@
     "0.25.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "0.26.x",
-        "project" : null
+        "version" : "0.26.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -84,8 +78,7 @@
     "0.26.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "0.27.x",
-        "project" : null
+        "version" : "0.27.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -97,8 +90,7 @@
     "0.27.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "0.28.x",
-        "project" : null
+        "version" : "0.28.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -110,8 +102,7 @@
     "0.28.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "0.29.x",
-        "project" : null
+        "version" : "0.29.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -123,8 +114,7 @@
     "0.29.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "0.30.x",
-        "project" : null
+        "version" : "0.30.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -136,8 +126,7 @@
     "0.30.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "0.31.x",
-        "project" : null
+        "version" : "0.31.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -151,8 +140,7 @@
     "0.31.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "0.32.x",
-        "project" : null
+        "version" : "0.32.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -166,8 +154,7 @@
     "0.32.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
-        "version" : "0.33.x",
-        "project" : null
+        "version" : "0.33.x"
       },
       "requirements" : {
         "supportedGenerations" : {
@@ -180,11 +167,24 @@
     },
     "0.33.x" : {
       "recipes" : [ ],
-      "nextRewrite" : null,
+      "nextRewrite" : {
+        "version" : "0.34.x"
+      },
       "requirements" : {
         "supportedGenerations" : {
           "archunit" : "1.4.x",
           "jmolecules-spring" : "0.33.x",
+          "spring-framework" : "6.2.x"
+        },
+        "excludedArtifacts" : [ ]
+      }
+    },
+    "0.34.x" : {
+      "recipes" : [ ],
+      "nextRewrite" : null,
+      "requirements" : {
+        "supportedGenerations" : {
+          "archunit" : "1.4.x",
           "spring-framework" : "6.2.x"
         },
         "excludedArtifacts" : [ ]

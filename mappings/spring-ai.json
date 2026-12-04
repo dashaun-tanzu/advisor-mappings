@@ -1,18 +1,25 @@
 {
   "slug" : "spring-ai",
-  "coordinates" : [ "org.springframework.ai:spring-ai-autoconfigure-mcp-server-common", "org.springframework.ai:spring-ai-mcp", "org.springframework.ai:spring-ai-mcp-annotations" ],
+  "coordinates" : [ "org.springframework.ai:spring-ai-autoconfigure-model-audio-observation", "org.springframework.ai:spring-ai-autoconfigure-model-chat-client", "org.springframework.ai:spring-ai-autoconfigure-model-chat-memory", "org.springframework.ai:spring-ai-autoconfigure-model-chat-observation", "org.springframework.ai:spring-ai-autoconfigure-model-embedding-observation", "org.springframework.ai:spring-ai-autoconfigure-model-image-observation", "org.springframework.ai:spring-ai-autoconfigure-model-openai", "org.springframework.ai:spring-ai-autoconfigure-model-tool", "org.springframework.ai:spring-ai-autoconfigure-retry", "org.springframework.ai:spring-ai-client-chat", "org.springframework.ai:spring-ai-commons", "org.springframework.ai:spring-ai-model", "org.springframework.ai:spring-ai-openai", "org.springframework.ai:spring-ai-retry", "org.springframework.ai:spring-ai-starter-model-openai", "org.springframework.ai:spring-ai-template-st" ],
   "repositoryUrl" : "",
   "rewrite" : {
+    "1.0.x" : {
+      "recipes" : [ ],
+      "nextRewrite" : {
+        "version" : "1.1.x"
+      },
+      "requirements" : {
+        "supportedGenerations" : { },
+        "excludedArtifacts" : [ ]
+      }
+    },
     "1.1.x" : {
       "recipes" : [ ],
       "nextRewrite" : {
         "version" : "2.0.x"
       },
       "requirements" : {
-        "supportedGenerations" : {
-          "spring-boot" : "3.5.x",
-          "spring-framework" : "6.2.x"
-        },
+        "supportedGenerations" : { },
         "excludedArtifacts" : [ ]
       }
     },
@@ -23,8 +30,15 @@
       },
       "requirements" : {
         "supportedGenerations" : {
+          "azure-identity" : "1.18.x",
+          "json-schema-validator" : "3.0.x",
+          "micrometer" : "1.17.x",
+          "micrometer-context-propagation" : "1.2.x",
+          "micrometer-tracing" : "1.7.x",
+          "reactor" : "3.8.x",
           "spring-boot" : "4.1.x",
-          "spring-framework" : "7.0.x"
+          "spring-framework" : "7.0.x",
+          "swagger" : "2.2.x"
         },
         "excludedArtifacts" : [ ]
       }
@@ -34,8 +48,15 @@
       "nextRewrite" : null,
       "requirements" : {
         "supportedGenerations" : {
+          "azure-identity" : "1.18.x",
+          "json-schema-validator" : "3.0.x",
+          "micrometer" : "1.18.x",
+          "micrometer-context-propagation" : "1.2.x",
+          "micrometer-tracing" : "1.8.x",
+          "reactor" : "3.9.x",
           "spring-boot" : "4.2.x",
-          "spring-framework" : "7.1.x"
+          "spring-framework" : "7.1.x",
+          "swagger" : "2.2.x"
         },
         "excludedArtifacts" : [ ]
       }
